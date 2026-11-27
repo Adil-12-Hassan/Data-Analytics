@@ -1,0 +1,11 @@
+ID,Product,Category,Quantity,Price,Revenue
+1,Laptop,Electronics,3,85000,255000
+2,Mouse,Accessories,15,1500,22500
+3,Keyboard,Accessories,10,3500,35000
+4,Monitor,Electronics,5,25000,125000
+5,Headphones,Accessories,8,4500,36000
+6,Mobile,Electronics,4,65000,260000
+7,USB,Accessories,20,1200,24000
+8,Printer,Electronics,2,35000,70000
+9,Webcam,Accessories,6,5500,33000
+10,Tablet,Electronics,3,45000,135000
